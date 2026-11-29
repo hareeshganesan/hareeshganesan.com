@@ -9,9 +9,10 @@ writing:
 ---
 
 <div class="home">
-  <section aria-labelledby="hi-im-hareesh">
-    <h1 id="hi-im-hareesh">Hi, I’m Hareesh.</h1>
-    <p>I help build products and services, mostly for consumers, at companies like Deliveroo and Amazon. Mostly they're services to put things in homes (food, medications), and my focus is usually on using bits to move atoms. For fun, I write and perform music, and like to build side projects.</p>
+  <section id="hi-im-hareesh" aria-label="Introduction">
+    {% capture readme %}{% include_relative README.md %}{% endcapture %}
+    {% assign intro = readme | split: '<!-- End of homepage intro -->' | first %}
+    {{ intro | replace_first: '## ', '# ' | markdownify }}
   </section>
 
   <section aria-labelledby="projects">
