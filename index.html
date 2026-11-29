@@ -1,0 +1,63 @@
+---
+layout: default
+writing:
+  /2026/11/28/why-arent-products-getting-better: ''
+  /2024/07/14/baby-calendar: ''
+  /2024/06/23/screentime: Screentime reduction
+  /2023/08/28/details: ''
+  /2023/08/16/subscriptions: Subscriptions
+---
+
+<div class="home">
+  <section aria-labelledby="hi-im-hareesh">
+    <h1 id="hi-im-hareesh">Hi, I’m Hareesh.</h1>
+    <p>I help build products and services, mostly for consumers, at companies like Deliveroo and Amazon. Mostly they're services to put things in homes (food, medications), and my focus is usually on using bits to move atoms. For fun, I write and perform music, and like to build side projects.</p>
+  </section>
+
+  <section aria-labelledby="projects">
+    <h2 id="projects">Projects</h2>
+    <dl class="projects">
+      <div>
+        <dt><a href="https://sorkin-next.vercel.app/">Sorkin</a></dt>
+        <dd>A Chrome extension to help you write and think faster by auto-generating first drafts and revisions of documents.</dd>
+      </div>
+      <div>
+        <dt><a href="https://longtweetsapp.com">Longtweets</a></dt>
+        <dd>Book recommendations from people you trust and follow</dd>
+      </div>
+      <div>
+        <dt>Transcribe</dt>
+        <dd>A webapp to help people take time-tracked notes for online courses</dd>
+      </div>
+    </dl>
+  </section>
+
+  <section aria-labelledby="writing">
+    <h2 id="writing">Writing</h2>
+    {% assign years = site.posts | group_by_exp: 'post', "post.date | date: '%Y'" %}
+    {% for year in years %}
+      {% capture entries %}
+        {% for post in year.items %}
+          {% assign listing = page.writing[post.id] %}
+          {% if listing and post.private != true %}
+            <li>
+              <a href="{{ post.url | relative_url }}">{{ listing | default: post.title | escape }}</a>
+              <time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: '%B %-d' }}</time>
+            </li>
+          {% endif %}
+        {% endfor %}
+      {% endcapture %}
+      {% assign entries = entries | strip %}
+      {% if entries != '' %}
+        <div class="writing-year">
+          <h3>{{ year.name }}</h3>
+          <ul>{{ entries }}</ul>
+        </div>
+      {% endif %}
+    {% endfor %}
+  </section>
+
+  <footer class="page-footer">
+    Shoot me a note at hareesh.ganesan [at] gmail.com, or <a href="https://www.twitter.com/hareeshganesan">@hareeshganesan</a>.
+  </footer>
+</div>

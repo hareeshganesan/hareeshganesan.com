@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Why aren’t products getting much better than they used to, despite the dramatic reduction in cost of coding?"
+title: "Why aren’t products getting better?"
 ---
 
 Given the fervor around AI, I would have expected software products I used to become much more magical. But, as a consumer, I don’t visibly observe improvements in most products on my phone, other than the addition of an agentic search bar everywhere. Today, most people state that the bottleneck has shifted to product taste, but fail to acknowledge that existing software paradigms (mobile, web) may just be saturated. Others cite the lack of business value generated and meaningful feature development as the reason that AI is a bubble. I argue both of these are untrue, that in fact the simplest explanation for lack of innovation is that the existing platforms have saturated.

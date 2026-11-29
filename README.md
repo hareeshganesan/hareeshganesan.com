@@ -4,12 +4,12 @@ I help build products and services, mostly for consumers, at companies like Deli
 
 ### Projects
 
-- [Sorkin]([url](https://sorkin-next.vercel.app/)) - A Chrome extension to help you write and think faster by auto-generating first drafts and revisions of documents. 
+- [Sorkin](https://sorkin-next.vercel.app/) - A Chrome extension to help you write and think faster by auto-generating first drafts and revisions of documents.
 - [Longtweets](https://longtweetsapp.com) - Book recommendations from people you trust and follow
 - Transcribe - A webapp to help people take time-tracked notes for online courses
 
 ### Writing
-- [Why aren’t products getting much better than they used to, despite the dramatic reduction in cost of coding?](https://hareeshganesan.com/2026/11/28/why-arent-products-getting-better)
+- [Why aren’t products getting better?](https://hareeshganesan.com/2026/11/28/why-arent-products-getting-better)
 - [Calendars for babies, or, project management with AIs](https://hareeshganesan.com/2024/07/14/baby-calendar)
 - [Screentime reduction](https://hareeshganesan.com/2024/06/23/screentime)
 - [Sweating the details](https://hareeshganesan.com/2023/08/28/details)
