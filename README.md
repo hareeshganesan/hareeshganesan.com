@@ -1,4 +1,4 @@
-## About me. 
+## About me 
 
 I help build products and services, mostly for consumers. Mostly they're services to put things in homes (food, medications), and my focus is usually on using bits to move atoms. Right now, I actually work at [Atoms](https://atoms.co/), and before that I worked for [Deliveroo](https://deliveroo.co.uk/) and [Amazon Pharmacy](http://pharmacy.amazon.com/). For fun, I write and perform music, and like to build side projects. 
 
