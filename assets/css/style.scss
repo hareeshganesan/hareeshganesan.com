@@ -259,6 +259,29 @@ p {
   margin: 24px auto;
 }
 
+.post-content figure {
+  margin: 24px 0;
+}
+
+.post-content .figure-images {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 8px;
+}
+
+.post-content .figure-images img {
+  width: 100%;
+  margin: 0;
+}
+
+.post-content figcaption {
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
 .post-content a:has(> img) {
   cursor: zoom-in;
 }
